@@ -1,0 +1,8 @@
+# kompilyatsiya natijalari
+*.exe
+*.o
+a.out
+bank
+
+# muharrir sozlamalari
+.vscode/
